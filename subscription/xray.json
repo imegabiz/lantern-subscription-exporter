@@ -38,21 +38,11 @@
   ],
   "outbounds": [
     {
-      "protocol": "shadowsocks",
-      "settings": {
-        "address": "129.146.73.172",
-        "port": 50356,
-        "method": "2022-blake3-chacha20-poly1305",
-        "password": "WfPA+Vaf13eHsft/JjMBj0KEf3y3u5FcTpVUvis4D6g="
-      },
-      "tag": "lantern-01-ss"
-    },
-    {
       "protocol": "vless",
       "settings": {
-        "address": "129.151.226.28",
-        "port": 61060,
-        "id": "3bf51e55-7260-47b3-9536-964a92012e03",
+        "address": "139.144.216.13",
+        "port": 59952,
+        "id": "ed5e5243-fb5c-4e25-a427-05f51c680a82",
         "encryption": "none",
         "flow": "xtls-rprx-vision"
       },
@@ -66,7 +56,7 @@
           "shortId": "1f2519bb96e5589c"
         }
       },
-      "tag": "lantern-02-vless"
+      "tag": "lantern-01-vless"
     },
     {
       "protocol": "shadowsocks",
@@ -76,14 +66,24 @@
         "method": "2022-blake3-chacha20-poly1305",
         "password": "C+hn1aiNxiSxzokw561lrI8az2liIT8UlCK8AUZb4/g="
       },
+      "tag": "lantern-02-ss"
+    },
+    {
+      "protocol": "shadowsocks",
+      "settings": {
+        "address": "129.151.92.179",
+        "port": 61312,
+        "method": "2022-blake3-chacha20-poly1305",
+        "password": "AOAER6O2Es/YPwBDB4BXupblyGZ6iDMgW3NThNXXYTA="
+      },
       "tag": "lantern-03-ss"
     },
     {
       "protocol": "vless",
       "settings": {
-        "address": "82.158.120.172",
-        "port": 61944,
-        "id": "73fed33f-c5cf-4b88-81e2-373bcf715753",
+        "address": "109.61.39.112",
+        "port": 65383,
+        "id": "2f427f3b-7bd1-40b9-8ca4-84303392d1be",
         "encryption": "none",
         "flow": "xtls-rprx-vision"
       },
@@ -102,9 +102,9 @@
     {
       "protocol": "vless",
       "settings": {
-        "address": "158.101.222.164",
-        "port": 63693,
-        "id": "f90f3e4a-9f55-45f5-82d1-d821b3f306d8",
+        "address": "134.98.136.244",
+        "port": 63788,
+        "id": "af0a82a9-d027-49e5-86b6-be3485b101ac",
         "encryption": "none",
         "flow": "xtls-rprx-vision"
       },
@@ -123,10 +123,10 @@
     {
       "protocol": "shadowsocks",
       "settings": {
-        "address": "129.151.90.190",
-        "port": 61312,
+        "address": "130.61.236.158",
+        "port": 59924,
         "method": "2022-blake3-chacha20-poly1305",
-        "password": "3SlpNOjdBcuUEGOfpD5fr2wSuZjf2MnHYh0GSHZ4hW0="
+        "password": "Yczuk24xM/7cHHUt1KPLOLxZWcg7e6bLqG5BVRD9rUw="
       },
       "tag": "lantern-06-ss"
     },
@@ -147,7 +147,7 @@
         "selector": [
           "lantern-"
         ],
-        "fallbackTag": "lantern-01-ss",
+        "fallbackTag": "lantern-01-vless",
         "strategy": {
           "type": "leastPing"
         }
