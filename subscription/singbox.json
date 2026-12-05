@@ -45,12 +45,12 @@
       "tag": "👽 Anonymous Lantern 🚀",
       "outbounds": [
         "👽 Anonymous Lantern 🌐",
+        "🇰🇿 Kazakhstan · Almaty · VLESS",
         "🇨🇱 Chile · Valparaiso · VLESS",
         "🇩🇪 Germany · Frankfurt · SS",
-        "🇸🇪 Sweden · Stockholm · VLESS",
-        "🇺🇸 U.S.A. · Phoenix · SS",
         "🇳🇱 Netherlands · Amsterdam · SS",
-        "🇬🇧 United Kingdom · Cardiff · SS"
+        "🇺🇸 U.S.A. · Phoenix · SS",
+        "🇩🇪 Germany · Frankfurt · SS #2"
       ],
       "default": "👽 Anonymous Lantern 🌐"
     },
@@ -58,12 +58,12 @@
       "type": "urltest",
       "tag": "👽 Anonymous Lantern 🌐",
       "outbounds": [
+        "🇰🇿 Kazakhstan · Almaty · VLESS",
         "🇨🇱 Chile · Valparaiso · VLESS",
         "🇩🇪 Germany · Frankfurt · SS",
-        "🇸🇪 Sweden · Stockholm · VLESS",
-        "🇺🇸 U.S.A. · Phoenix · SS",
         "🇳🇱 Netherlands · Amsterdam · SS",
-        "🇬🇧 United Kingdom · Cardiff · SS"
+        "🇺🇸 U.S.A. · Phoenix · SS",
+        "🇩🇪 Germany · Frankfurt · SS #2"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "3m",
@@ -71,10 +71,31 @@
     },
     {
       "type": "vless",
+      "tag": "🇰🇿 Kazakhstan · Almaty · VLESS",
+      "server": "109.61.39.110",
+      "server_port": 64599,
+      "uuid": "cc33d4a3-5be7-4ae1-813d-ea5ffb6433b0",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "U7t4RFE9MSMtC-o1DoJ8pYzKMfgVpTg6ZhTTknBrVkU",
+          "short_id": "1f2519bb96e5589c"
+        }
+      }
+    },
+    {
+      "type": "vless",
       "tag": "🇨🇱 Chile · Valparaiso · VLESS",
-      "server": "155.181.43.62",
-      "server_port": 60702,
-      "uuid": "4193ba00-4edd-4d44-a36d-def1ef0b5b47",
+      "server": "148.116.111.18",
+      "server_port": 61406,
+      "uuid": "578011d5-186f-4c82-8433-b1df38fa7e56",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
@@ -93,39 +114,10 @@
     {
       "type": "shadowsocks",
       "tag": "🇩🇪 Germany · Frankfurt · SS",
-      "server": "47.90.211.133",
-      "server_port": 443,
+      "server": "130.61.238.222",
+      "server_port": 59924,
       "method": "2022-blake3-chacha20-poly1305",
-      "password": "3NBsnBLanPfG6i3S2GTHineswr6EeSJPb0PCeMQoGoA="
-    },
-    {
-      "type": "vless",
-      "tag": "🇸🇪 Sweden · Stockholm · VLESS",
-      "server": "82.70.46.140",
-      "server_port": 62787,
-      "uuid": "1840bbf8-d551-48fe-a5e5-e598f92c979f",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.cloudflare.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "U7t4RFE9MSMtC-o1DoJ8pYzKMfgVpTg6ZhTTknBrVkU",
-          "short_id": "1f2519bb96e5589c"
-        }
-      }
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇺🇸 U.S.A. · Phoenix · SS",
-      "server": "129.146.200.13",
-      "server_port": 50356,
-      "method": "2022-blake3-chacha20-poly1305",
-      "password": "pn97P3ODOpEYfBnP51II7zp3JSF7PzsVnx8ffaHjMVk="
+      "password": "5X6LJ589+mdRURb44lqhKhsH/eQbt1sJS1sYruDPnBw="
     },
     {
       "type": "shadowsocks",
@@ -137,11 +129,19 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "🇬🇧 United Kingdom · Cardiff · SS",
-      "server": "129.151.83.7",
-      "server_port": 61312,
+      "tag": "🇺🇸 U.S.A. · Phoenix · SS",
+      "server": "129.146.5.57",
+      "server_port": 50356,
       "method": "2022-blake3-chacha20-poly1305",
-      "password": "gRZFWjpcYlGlAsMqdEtsBN/QEvfLgu7DoayQwpcgweE="
+      "password": "dYtZn7sWu4YKd9MUgrL5plnlp7wIbPKzV1izJLu71lE="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇩🇪 Germany · Frankfurt · SS #2",
+      "server": "47.90.211.133",
+      "server_port": 443,
+      "method": "2022-blake3-chacha20-poly1305",
+      "password": "3NBsnBLanPfG6i3S2GTHineswr6EeSJPb0PCeMQoGoA="
     },
     {
       "type": "direct",
