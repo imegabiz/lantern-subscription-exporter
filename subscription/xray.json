@@ -40,9 +40,9 @@
     {
       "protocol": "vless",
       "settings": {
-        "address": "40.233.20.103",
-        "port": 61316,
-        "id": "f84e902c-86ac-41a8-9415-382836568ba4",
+        "address": "83.229.15.13",
+        "port": 62890,
+        "id": "04a642fe-97c2-4887-b99a-b53fc769a5ef",
         "encryption": "none",
         "flow": "xtls-rprx-vision"
       },
@@ -61,9 +61,9 @@
     {
       "protocol": "vless",
       "settings": {
-        "address": "172.233.21.78",
-        "port": 65008,
-        "id": "bb7021de-934a-4d67-a339-9ca00c4ff2f3",
+        "address": "104.105.78.205",
+        "port": 59413,
+        "id": "3782f8ec-e18a-421a-83c8-e06a8c67f36e",
         "encryption": "none",
         "flow": "xtls-rprx-vision"
       },
@@ -82,12 +82,22 @@
     {
       "protocol": "shadowsocks",
       "settings": {
-        "address": "134.65.61.149",
-        "port": 61312,
+        "address": "130.61.236.158",
+        "port": 59924,
         "method": "2022-blake3-chacha20-poly1305",
-        "password": "TCqu2+Acxcx11FoQP2sl5diYLFbCaLCRPpft07nRqy8="
+        "password": "SRpevm8wrt5+T6br4q0xMXJgy0wK6jqalGTqfs//TVg="
       },
       "tag": "lantern-03-ss"
+    },
+    {
+      "protocol": "shadowsocks",
+      "settings": {
+        "address": "129.151.95.26",
+        "port": 61312,
+        "method": "2022-blake3-chacha20-poly1305",
+        "password": "R/o02mLFKVAdnCam1u58AqAJUVzAvYjZXxbDYoWduNs="
+      },
+      "tag": "lantern-04-ss"
     },
     {
       "protocol": "shadowsocks",
@@ -97,38 +107,17 @@
         "method": "2022-blake3-chacha20-poly1305",
         "password": "3NBsnBLanPfG6i3S2GTHineswr6EeSJPb0PCeMQoGoA="
       },
-      "tag": "lantern-04-ss"
+      "tag": "lantern-05-ss"
     },
     {
       "protocol": "shadowsocks",
       "settings": {
-        "address": "129.146.117.3",
-        "port": 50356,
+        "address": "51.170.180.68",
+        "port": 45819,
         "method": "2022-blake3-chacha20-poly1305",
-        "password": "FdakiR5H54XrsrIIsbv3hbBrjW2H19OBOU5Ge+3NBWE="
+        "password": "r7P6eQcp+Ta0r4761Gn6rsQ/72NWuGfUueF6OoPBHxk="
       },
-      "tag": "lantern-05-ss"
-    },
-    {
-      "protocol": "vless",
-      "settings": {
-        "address": "158.178.152.172",
-        "port": 59005,
-        "id": "df466663-a5cc-4698-986b-cbc06036b098",
-        "encryption": "none",
-        "flow": "xtls-rprx-vision"
-      },
-      "streamSettings": {
-        "network": "raw",
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "www.cloudflare.com",
-          "fingerprint": "chrome",
-          "password": "U7t4RFE9MSMtC-o1DoJ8pYzKMfgVpTg6ZhTTknBrVkU",
-          "shortId": "1f2519bb96e5589c"
-        }
-      },
-      "tag": "lantern-06-vless"
+      "tag": "lantern-06-ss"
     },
     {
       "tag": "direct",
